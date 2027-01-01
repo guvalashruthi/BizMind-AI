@@ -293,16 +293,17 @@ All 16 automated tests passed successfully
 during local verification on January 1, 2027.
 
 
-## Author
 
-**Guvala Shruthi**
+## Contributors
 
-B.Tech - Computer Science and Engineering
+### Guvala Shruthi
 
-CVR College of Engineering, Hyderabad, India
+GitHub: [@guvalashruthi](https://github.com/guvalashruthi)
 
-Interests: Agentic AI, Artificial Intelligence,
-Machine Learning and Full-Stack Development.
+### Jatin Gupta
+
+GitHub: [@FRIEND_USERNAME](https://github.com/Jaggug11)
+
 
 ---
 
