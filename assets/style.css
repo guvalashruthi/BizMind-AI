@@ -1,0 +1,43 @@
+.stApp {
+    background-color: #0B1120;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #111827;
+    border-right: 1px solid #263449;
+}
+
+[data-testid="stMetric"] {
+    background-color: #151E2E;
+    border: 1px solid #263449;
+    padding: 22px;
+    border-radius: 14px;
+}
+
+[data-testid="stMetricValue"] {
+    font-weight: 700;
+    font-size: 28px;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #94A3B8;
+}
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 18px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    font-weight: 600;
+    padding: 12px;
+}
+
+.stButton > button {
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.block-container {
+    padding-top: 2.5rem;
+    padding-bottom: 2rem;
+}

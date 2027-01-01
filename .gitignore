@@ -1,0 +1,32 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local databases
+*.db
+*.sqlite3
+
+# AI model weights
+*.gguf
+*.safetensors
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+.vscode/
+.coverage
+htmlcov/

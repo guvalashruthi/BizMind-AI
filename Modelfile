@@ -1,0 +1,6 @@
+
+FROM qwen3:4b-instruct-2507-q4_K_M
+
+PARAMETER num_ctx 2048
+PARAMETER num_predict 256
+PARAMETER num_gpu 0
