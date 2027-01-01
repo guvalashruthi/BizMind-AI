@@ -171,8 +171,49 @@ http://localhost:8501
 python -m agent.core
 ```
 
+
+
 ### 7. Run Automated Tests
 
 ```bash
 python -m pytest -v
 ```
+
+
+## Application Screenshots
+
+### 1. Executive Dashboard
+
+Monitor key financial metrics, including total revenue,
+gross profit, profit margin and total orders.
+
+![Executive Dashboard](screenshots/overview.png)
+
+### 2. Performance Analytics
+
+Explore product and regional performance through
+interactive visualizations and ranking metrics.
+
+![Performance Analytics](screenshots/performance.png)
+
+### 3. Automated Business Insights
+
+Identify profitability declines and margin deterioration
+through deterministic analytical rules.
+
+![Business Insights](screenshots/insights.png)
+
+### 4. Agentic AI Business Analyst
+
+Interact with a local AI agent that dynamically selects
+analytical tools and provides data-driven business insights
+with transparent execution traces.
+
+![AI Business Analyst](screenshots/ai-analyst.png)
+
+### 5. Dataset Workspace
+
+Upload, validate, clean, explore and export business datasets.
+
+![Dataset Workspace](screenshots/dataset.png)
+
