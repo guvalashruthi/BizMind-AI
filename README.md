@@ -217,3 +217,74 @@ Upload, validate, clean, explore and export business datasets.
 
 ![Dataset Workspace](screenshots/dataset.png)
 
+
+
+## Testing and Reliability
+
+BizMind uses Pytest to validate the correctness and
+reliability of its analytical engine.
+
+### Verified Test Coverage
+
+- Dataset schema validation.
+- Data cleaning and invalid record handling.
+- Financial metric calculations.
+- Product and regional performance analysis.
+- Monthly trend calculations.
+- Profitability decline detection.
+
+### Agent Reliability Mechanisms
+
+- Tool argument normalization.
+- Runtime parameter validation.
+- Restricted analytical tool registry.
+- Maximum agent iteration limits.
+- Maximum tool execution limits.
+- Transparent tool execution traces.
+- Dataset-specific analytical tools.
+
+### Run Tests
+
+```bash
+python -m pytest -v
+```
+
+## Current Limitations
+
+- Local CPU inference may introduce response latency.
+- Small language models may produce inaccurate interpretations.
+- CSV datasets must follow the supported sales data schema.
+- Profitability alerts use rule-based detection.
+- Limited context window for complex analytical investigations.
+- Chat history is displayed, but questions are processed independently.
+
+## Future Enhancements
+
+- Multi-agent collaboration for specialized business analysis.
+- Predictive sales forecasting.
+- Machine learning-based anomaly detection.
+- Natural-language-to-SQL integration.
+- Conversational memory and contextual reasoning.
+- Automated PDF business intelligence reports.
+- Retrieval-Augmented Generation (RAG).
+- Excel and database integration.
+- Model Context Protocol (MCP) integration.
+- Authentication and role-based access control.
+- Cloud deployment and scalable inference.
+
+## Author
+
+**Guvala Shruthi**
+
+B.Tech - Computer Science and Engineering
+
+CVR College of Engineering, Hyderabad, India
+
+Interests: Agentic AI, Artificial Intelligence,
+Machine Learning and Full-Stack Development.
+
+---
+
+If you find this project useful, consider giving
+the repository a star.
+
