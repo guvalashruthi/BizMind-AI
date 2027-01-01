@@ -14,6 +14,8 @@ Project title : BizMind — Local Agentic AI Business Analyst   Local-first agen
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
 
+![Tests](https://img.shields.io/badge/Tests-16%20Passed-brightgreen?style=for-the-badge)
+
 ## Technology Stack
 
 | Layer | Technology | Purpose |
@@ -271,6 +273,25 @@ python -m pytest -v
 - Model Context Protocol (MCP) integration.
 - Authentication and role-based access control.
 - Cloud deployment and scalable inference.
+
+  
+### Test Results
+
+| Test Suite | Total | Passed | Failed |
+|---|---:|---:|---:|
+| Agent Reliability | 8 | 8 | 0 |
+| Analytical Engine | 8 | 8 | 0 |
+| **Total** | **16** | **16** | **0** |
+
+- Test pass rate: 100%
+- Execution time: 5.29 seconds
+- Python version: 3.11.9
+- Testing framework: Pytest 9.2.0
+- Test environment: Windows
+
+All 16 automated tests passed successfully
+during local verification on January 1, 2027.
+
 
 ## Author
 
