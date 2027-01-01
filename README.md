@@ -302,7 +302,7 @@ GitHub: [@guvalashruthi](https://github.com/guvalashruthi)
 
 ### Jatin Gupta
 
-GitHub: [@FRIEND_USERNAME](https://github.com/Jaggug11)
+GitHub: [@Jaggug11](https://github.com/Jaggug11)
 
 
 ---
